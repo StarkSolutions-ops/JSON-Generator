@@ -1,1 +1,1 @@
-# Futebol Manager
+# Futebol Manager Editor
