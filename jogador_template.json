@@ -1,0 +1,83 @@
+{
+  "id": "PLY-0001",
+  "nome": "Nome do Jogador",
+  "clube": "Nome do Clube",
+  "selecao": "Nome da Seleção",
+  "nacionalidade": "Brasil",
+  "posicoes": [
+    "ATA",
+    "PD"
+  ],
+  "ovr": 85,
+  "numeracao": 9,
+  "altura": 182,
+  "idade": 24,
+  "atributos": {
+    "tecnicos_linha": {
+      "finalizacao": 84,
+      "chute_de_longe": 78,
+      "forca_do_chute": 82,
+      "voleio": 76,
+      "penalti": 80,
+      "falta": 72,
+      "cabeceio": 79,
+      "passe_curto": 81,
+      "passe_longo": 70,
+      "cruzamento": 74,
+      "lancamento": 68,
+      "controle_de_bola": 85,
+      "drible": 86,
+      "conducao": 84,
+      "primeiro_toque": 83,
+      "marcacao": 42,
+      "desarme_em_pe": 38,
+      "carrinho": 35,
+      "interceptacao": 40
+    },
+    "fisicos": {
+      "aceleracao": 88,
+      "velocidade_final": 87,
+      "agilidade": 85,
+      "equilibrio": 80,
+      "impulsao": 78,
+      "forca_fisica": 76,
+      "resistencia": 82,
+      "reacao": 84,
+      "propensao_a_lesoes": 25
+    },
+    "mentais_e_taticos": {
+      "visao_de_jogo": 79,
+      "posicionamento_ofensivo": 86,
+      "posicionamento_defensivo": 36,
+      "tomada_de_decisao": 80,
+      "antecipacao": 81,
+      "compostura": 82,
+      "concentracao": 77,
+      "agressividade": 68,
+      "bravura": 75,
+      "lideranca": 65,
+      "trabalho_em_equipe": 78,
+      "dedicacao": 80,
+      "imprevisibilidade": 84
+    },
+    "goleiro": {
+      "reflexos": 12,
+      "elasticidade": 10,
+      "manejo": 11,
+      "posicionamento_no_gol": 10,
+      "saida_do_gol": 9,
+      "reposicao_com_os_pes": 14,
+      "reposicao_com_as_maos": 12,
+      "um_contra_um": 10,
+      "comunicacao_com_a_defesa": 11,
+      "defesa_de_penaltis": 8
+    },
+    "perfil_complementar": {
+      "perna_boa": "Direita",
+      "perna_ruim": 4,
+      "habilidade_fintas": 4,
+      "consistencia": 15,
+      "jogos_importantes": 14
+    }
+  }
+}

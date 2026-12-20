@@ -1,0 +1,64 @@
+{
+  "id": "CLB-0001",
+  "nome": "Nome do Clube",
+  "nome_curto": "CLB",
+  "sigla": "NCL",
+  "pais": "Brasil",
+  "cidade": "São Paulo",
+  "ano_fundacao": 1910,
+  "cores": {
+    "primaria": "#000000",
+    "secundaria": "#FFFFFF",
+    "terciaria": "#FFD700"
+  },
+  "escudo_url": "assets/escudos/clb-0001.png",
+  "estadio": {
+    "nome": "Estádio Principal",
+    "capacidade": 45000,
+    "gramado": "Natural",
+    "ano_inauguracao": 1980
+  },
+  "competicoes": {
+    "liga_id": "LIG-001",
+    "divisao": 1,
+    "outras_competicoes": [
+      "COPA-001",
+      "CONT-001"
+    ]
+  },
+  "reputacao": 82,
+  "financas": {
+    "orcamento_transferencias": 15000000,
+    "orcamento_salarios": 2500000,
+    "balanco_total": 35000000,
+    "valor_de_mercado": 180000000,
+    "moeda": "EUR"
+  },
+  "infraestrutura": {
+    "centro_treinamento": 16,
+    "categorias_de_base": 15,
+    "departamento_medico": 14,
+    "olheiros": 15
+  },
+  "elenco": {
+    "jogadores_ids": [
+      "PLY-0001",
+      "PLY-0002",
+      "PLY-0003"
+    ],
+    "capitao_id": "PLY-0001",
+    "batedor_penalti_id": "PLY-0001",
+    "batedor_falta_id": "PLY-0002",
+    "batedor_escanteio_id": "PLY-0002"
+  },
+  "tatica_padrao": {
+    "formacao": "4-3-3",
+    "estilo_de_jogo": "Posse de Bola",
+    "mentalidade": "Equilibrada",
+    "pressao": "Alta"
+  },
+  "rivais_ids": [
+    "CLB-0002",
+    "CLB-0003"
+  ]
+}

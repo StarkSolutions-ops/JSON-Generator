@@ -1,0 +1,54 @@
+{
+  "id": "SEL-0001",
+  "nome": "Brasil",
+  "nome_curto": "Brasil",
+  "sigla": "BRA",
+  "pais": "Brasil",
+  "confederacao": "CONMEBOL",
+  "ano_fundacao": 1914,
+  "cores": {
+    "primaria": "#FFDF00",
+    "secundaria": "#009C3B",
+    "terciaria": "#002776"
+  },
+  "escudo_url": "assets/selecoes/sel-0001.png",
+  "bandeira_url": "assets/bandeiras/bra.png",
+  "estadio_principal": {
+    "nome": "Estádio do Maracanã",
+    "cidade": "Rio de Janeiro",
+    "capacidade": 78838
+  },
+  "reputacao": 95,
+  "ranking_fifa": 5,
+  "pontos_ranking": 1785.4,
+  "competicoes": {
+    "continental_id": "CONT-SEL-001",
+    "eliminatorias_id": "ELIM-001",
+    "copa_do_mundo_id": "CDM-001"
+  },
+  "elenco": {
+    "convocados_ids": [
+      "PLY-0001",
+      "PLY-0002",
+      "PLY-0003"
+    ],
+    "capitao_id": "PLY-0001",
+    "batedor_penalti_id": "PLY-0001",
+    "batedor_falta_id": "PLY-0002",
+    "batedor_escanteio_id": "PLY-0002"
+  },
+  "comissao_tecnica": {
+    "tecnico_id": "TEC-0001",
+    "auxiliar_id": "TEC-0002"
+  },
+  "tatica_padrao": {
+    "formacao": "4-2-3-1",
+    "estilo_de_jogo": "Ofensivo",
+    "mentalidade": "Ofensiva",
+    "pressao": "Média-Alta"
+  },
+  "rivais_ids": [
+    "SEL-0002",
+    "SEL-0003"
+  ]
+}
